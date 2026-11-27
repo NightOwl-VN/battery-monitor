@@ -21,15 +21,12 @@ A lightweight, modern open-source Linux utility that displays the battery percen
      - 🟢 **Emerald Green**: Healthy battery (≥ 50%)
      - 🟡 **Amber Yellow**: Moderate battery (20% – 49%)
      - 🔴 **Vivid Red**: Low battery (< 20%)
-     - ⚡ **Cyan Bolt**: Actively charging
-2. **Dedicated Vector Icons for Every Peripheral**:
+2. **Dedicated Vector Icons for Peripherals**:
    - 🖱️ **Mouse**
    - ⌨️ **Keyboard**
    - 🎧 **Headphones / Headset**
    - 🔊 **Speaker**
    - 🎮 **Gamepad / Controller**
-   - ✏️ **Stylus / Pen**
-   - 💻 **Laptop Battery** *(optional)*
 3. **Automatic Duplicate Index Badges (`1, 2, 3`)**:
    - When multiple devices of the same type are connected (e.g., two mice or two speakers), a crisp numeric badge (`1`, `2`, `3`) is rendered directly onto the icon so you can distinguish between them at a glance.
 4. **Real-time Reactive Device Lifecycle**:
@@ -175,15 +172,12 @@ python3 -m unittest discover -s tests -v
      - 🟢 **Xanh lá**: Pin khỏe (≥ 50%)
      - 🟡 **Vàng cam**: Pin trung bình (20% – 49%)
      - 🔴 **Đỏ**: Pin yếu (< 20%)
-     - ⚡ **Xanh lam (Cyan)**: Đang cắm sạc
 2. **Hệ thống Icon Vector sắc nét cho từng loại thiết bị**:
    - 🖱️ **Chuột (Mouse)**
    - ⌨️ **Bàn phím (Keyboard)**
    - 🎧 **Tai nghe (Headphones / Headset)**
    - 🔊 **Loa (Speaker)**
    - 🎮 **Tay cầm chơi game (Gamepad / Controller)**
-   - ✏️ **Bút cảm ứng (Stylus / Pen)**
-   - 💻 **Pin máy tính (Laptop Battery - tùy chọn bật/tắt)**
 3. **Tự động đánh số phân biệt `1, 2, 3` khi có nhiều thiết bị cùng loại**:
    - Khi kết nối từ 2 thiết bị cùng loại (ví dụ: 2 chuột hoặc 2 loa), icon trên taskbar tự động gắn huy hiệu số (`1`, `2`, `3`) sắc nét giúp nhận diện tức thì.
 4. **Phản hồi thời gian thực qua D-Bus**:
