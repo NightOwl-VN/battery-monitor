@@ -7,6 +7,7 @@ starting the application upon user login.
 import os
 import sys
 from pathlib import Path
+from typing import Optional, Union
 
 
 class AutostartManager:
@@ -15,7 +16,7 @@ class AutostartManager:
     AUTOSTART_DIR = Path.home() / ".config" / "autostart"
     DESKTOP_FILE_NAME = "battery-monitor.desktop"
 
-    def __init__(self, app_entry_script: Optional_path = None):
+    def __init__(self, app_entry_script: Optional[Union[str, Path]] = None):
         if app_entry_script is None:
             # Default to app.py in project root
             base_dir = Path(__file__).resolve().parent.parent
