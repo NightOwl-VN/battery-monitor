@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.1.0
+Type=Application
+Name=Battery Monitor
+GenericName=Device Battery Monitor
+Comment=Hiển thị % pin các thiết bị ngoại vi trên thanh taskbar Ubuntu
+Exec=battery-monitor %u
+Icon=battery-monitor
+Terminal=false
+Categories=Utility;HardwareSettings;Settings;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
